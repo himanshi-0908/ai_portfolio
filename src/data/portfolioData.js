@@ -18,7 +18,7 @@ export const PROFILE = {
   email: "himanshirana667@gmail.com",
   phone: "+91 6397626564",
   resumeUrl: "./assets/himanshi_genai.pdf",
-  avatarUrl: "./assets/image.png",
+  avatarUrl: "/assets/image.png",
   socials: [
     {
       label: "GitHub",
