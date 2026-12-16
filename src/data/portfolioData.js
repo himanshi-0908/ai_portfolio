@@ -1,3 +1,6 @@
+import avatarUrl from "../../assets/image.png";
+import resumeUrl from "../../assets/Himanshi_genai.pdf?url";
+
 export const PROFILE = {
   name: "Himanshi",
   role: "AI / ML Engineer",
@@ -17,8 +20,8 @@ export const PROFILE = {
   availability: "Open to AI/ML & GenAI Engineering roles",
   email: "himanshirana667@gmail.com",
   phone: "+91 6397626564",
-  resumeUrl: "./assets/himanshi_genai.pdf",
-  avatarUrl: "/assets/image.png",
+  resumeUrl,
+  avatarUrl,
   socials: [
     {
       label: "GitHub",
